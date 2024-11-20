@@ -1,2 +1,0 @@
-# INDdata
-collected news samples
